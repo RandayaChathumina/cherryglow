@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cherry Glow - Cute & Trendy Fancy Items</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for Cute & Elegant Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Quicksand', sans-serif;
+        }
+        .serif-title {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="bg-[#FFF5F6] text-gray-800 selection:bg-pink-200">
+
+    <!-- Header Navigation -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-pink-100 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-2">
+                <!-- Fallback logo circle; you can replace this 'src' with your uploaded logo link -->
+                <div class="w-10 h-10 rounded-full bg-pink-100 flex items-center justify-center text-xl font-bold text-[#D0002E]">🍒</div>
+                <span class="serif-title text-xl font-bold tracking-wide text-gray-900">Cherry<span class="text-[#D0002E]"> Glow</span></span>
+            </a>
+            <nav class="hidden md:flex space-x-6 text-sm font-semibold text-gray-600">
+                <a href="#catalog" class="hover:text-[#D0002E] transition">Catalog</a>
+                <a href="#how-to-order" class="hover:text-[#D0002E] transition">How to Order</a>
+                <a href="#contact" class="hover:text-[#D0002E] transition">Contact Us</a>
+            </nav>
+            <div class="flex items-center space-x-3">
+                <a href="https://wa.me/94726306626" target="_blank" class="bg-[#D0002E] text-white px-4 py-2 rounded-full text-xs font-bold hover:bg-[#b00027] transition shadow-md shadow-red-100 flex items-center space-x-1">
+                    <span>Order Now</span>
+                    <span class="text-sm">💬</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner Section -->
+    <section class="relative bg-gradient-to-b from-[#FFE3E8] to-[#FFF5F6] px-4 py-12 md:py-20 text-center">
+        <!-- Floating Sparkles & Cherry Accents -->
+        <span class="absolute top-10 left-10 text-2xl opacity-40">✨</span>
+        <span class="absolute bottom-10 right-10 text-2xl opacity-40">🎀</span>
+        
+        <div class="max-w-3xl mx-auto">
+            <div class="inline-block bg-white border border-pink-200 text-[#D0002E] text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-4">
+                🍒 Now Open & Taking Orders!
+            </div>
+            <h1 class="serif-title text-4xl md:text-6xl font-bold text-gray-900 leading-tight mb-4">
+                Cute & Trendy Fancy Items <br class="hidden md:inline">
+                <span class="italic text-[#D0002E]">Just For You</span> 💖
+            </h1>
+            <p class="text-gray-600 md:text-lg max-w-xl mx-auto mb-8">
+                Explore our curated collection of aesthetic accessories, designed to add a touch of sparkle to your daily style. 
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#catalog" class="w-full sm:w-auto bg-[#D0002E] text-white px-8 py-3 rounded-full font-bold shadow-lg hover:bg-[#b00027] transition flex items-center justify-center space-x-2">
+                    <span>Browse Collection</span>
+                    <span>✨</span>
+                </a>
+                <a href="https://wa.me/94726306626" target="_blank" class="w-full sm:w-auto bg-white text-gray-800 border border-pink-200 px-8 py-3 rounded-full font-bold hover:bg-pink-50 transition flex items-center justify-center space-x-2">
+                    <span>Chat on WhatsApp</span>
+                    <span class="text-green-500">💬</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Selling Points Banner -->
+    <section class="max-w-6xl mx-auto px-4 py-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white border border-pink-100 rounded-2xl p-6 text-center shadow-sm flex flex-col items-center">
+            <div class="w-12 h-12 rounded-full bg-pink-100 flex items-center justify-center text-2xl mb-3">📦</div>
+            <h3 class="font-bold text-gray-900 mb-1">Islandwide Delivery</h3>
+            <p class="text-xs text-gray-500">We safely deliver our cute accessories directly to your doorstep anywhere in Sri Lanka.</p>
+        </div>
+        <div class="bg-white border border-pink-100 rounded-2xl p-6 text-center shadow-sm flex flex-col items-center">
+            <div class="w-12 h-12 rounded-full bg-pink-100 flex items-center justify-center text-2xl mb-3">🎁</div>
+            <h3 class="font-bold text-gray-900 mb-1">Cute Packaging Included</h3>
+            <p class="text-xs text-gray-500">Every order comes beautifully packed—perfect as a gift to yourself or someone special.</p>
+        </div>
+        <div class="bg-white border border-pink-100 rounded-2xl p-6 text-center shadow-sm flex flex-col items-center">
+            <div class="w-12 h-12 rounded-full bg-pink-100 flex items-center justify-center text-2xl mb-3">💖</div>
+            <h3 class="font-bold text-gray-900 mb-1">Handpicked Selections</h3>
+            <p class="text-xs text-gray-500">Each piece is hand-selected to ensure trendy designs and great quality.</p>
+        </div>
+    </section>
+
+    <!-- Product Catalog Grid -->
+    <section id="catalog" class="max-w-6xl mx-auto px-4 py-12">
+        <div class="text-center mb-12">
+            <h2 class="serif-title text-3xl md:text-4xl font-bold text-gray-900">Our Collections</h2>
+            <div class="h-1 w-12 bg-[#D0002E] mx-auto my-3 rounded"></div>
+            <p class="text-gray-500 text-sm">Catalog එක බලලා පහත බටන් එකෙන් WhatsApp හරහා ඕඩර් කරන්න 🛍️</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Product Category Card: Earrings -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition border border-pink-50 flex flex-col h-full">
+                <div class="relative bg-pink-50 h-64 overflow-hidden flex items-center justify-center">
+                    <!-- Standard placeholder image - can be replaced with actual product photos -->
+                    <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&q=80&w=600" alt="Earrings Collection" class="object-cover w-full h-full hover:scale-105 transition duration-300">
+                    <span class="absolute top-3 right-3 bg-white/90 backdrop-blur text-[#D0002E] text-[10px] font-bold px-2 py-1 rounded-full shadow-sm">NEW ARRIVAL</span>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="font-bold text-lg text-gray-900 mb-1">Elegant Earrings</h3>
+                    <p class="text-gray-500 text-xs mb-4 flex-grow">Dainty and cute designs ranging from hoops, studs, to aesthetic drops.</p>
+                    <a href="https://wa.me/94726306626?text=Hi%20Cherry%20Glow!%20I'd%20like%20to%20know%20more%20about%20your%20Earrings%20collection." target="_blank" class="w-full py-2.5 rounded-full bg-[#D0002E] text-white font-bold text-xs text-center block hover:bg-[#b00027] transition shadow-md shadow-red-100">
+                        Order via WhatsApp 💬
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product Category Card: Hair Clips -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition border border-pink-50 flex flex-col h-full">
+                <div class="relative bg-pink-50 h-64 overflow-hidden flex items-center justify-center">
+                    <img src="https://images.unsplash.com/photo-1623859604107-1bc5f6d747a8?auto=format&fit=crop&q=80&w=600" alt="Hair Clips" class="object-cover w-full h-full hover:scale-105 transition duration-300">
+                    <span class="absolute top-3 right-3 bg-white/90 backdrop-blur text-[#D0002E] text-[10px] font-bold px-2 py-1 rounded-full shadow-sm">CUTE & TRENDY</span>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="font-bold text-lg text-gray-900 mb-1">Aesthetic Hair Clips</h3>
+                    <p class="text-gray-500 text-xs mb-4 flex-grow">Aesthetic claw clips, bow clips, and pins to perfect your everyday hairdos.</p>
+                    <a href="https://wa.me/94726306626?text=Hi%20Cherry%20Glow!%20I'd%20like%20to%20know%20more%20about%20your%20Hair%20Clips%20collection." target="_blank" class="w-full py-2.5 rounded-full bg-[#D0002E] text-white font-bold text-xs text-center block hover:bg-[#b00027] transition shadow-md shadow-red-100">
+                        Order via WhatsApp 💬
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product Category Card: Bracelets -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition border border-pink-50 flex flex-col h-full">
+                <div class="relative bg-pink-50 h-64 overflow-hidden flex items-center justify-center">
+                    <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&q=80&w=600" alt="Bracelets" class="object-cover w-full h-full hover:scale-105 transition duration-300">
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="font-bold text-lg text-gray-900 mb-1">Charming Bracelets</h3>
+                    <p class="text-gray-500 text-xs mb-4 flex-grow">Charm bracelets, delicate chains, and beaded wristwear for every occasion.</p>
+                    <a href="https://wa.me/94726306626?text=Hi%20Cherry%20Glow!%20I'd%20like%20to%20know%20more%20about%20your%20Bracelets%20collection." target="_blank" class="w-full py-2.5 rounded-full bg-[#D0002E] text-white font-bold text-xs text-center block hover:bg-[#b00027] transition shadow-md shadow-red-100">
+                        Order via WhatsApp 💬
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product Category Card: Cute Purses -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition border border-pink-50 flex flex-col h-full">
+                <div class="relative bg-pink-50 h-64 overflow-hidden flex items-center justify-center">
+                    <img src="https://images.unsplash.com/photo-1566150905458-1bf1fc15aae9?auto=format&fit=crop&q=80&w=600" alt="Cute Purses" class="object-cover w-full h-full hover:scale-105 transition duration-300">
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="font-bold text-lg text-gray-900 mb-1">Cute Purses & Pouches</h3>
+                    <p class="text-gray-500 text-xs mb-4 flex-grow">Mini trendy purses, makeup bags, and pouches with super adorable themes.</p>
+                    <a href="https://wa.me/94726306626?text=Hi%20Cherry%20Glow!%20I'd%20like%20to%20know%20more%20about%20your%20Cute%20Purses%20collection." target="_blank" class="w-full py-2.5 rounded-full bg-[#D0002E] text-white font-bold text-xs text-center block hover:bg-[#b00027] transition shadow-md shadow-red-100">
+                        Order via WhatsApp 💬
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How To Order Guide -->
+    <section id="how-to-order" class="bg-white py-16 border-t border-b border-pink-100">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="serif-title text-3xl font-bold text-center text-gray-900 mb-12">How to Place Your Order</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+                <!-- Step 1 -->
+                <div class="text-center">
+                    <div class="w-10 h-10 rounded-full bg-pink-100 text-[#D0002E] font-bold flex items-center justify-center mx-auto mb-3">1</div>
+                    <h4 class="font-bold text-sm text-gray-900 mb-1">Browse Catalog</h4>
+                    <p class="text-xs text-gray-500">Look through our cute social pages or website items above.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="text-center">
+                    <div class="w-10 h-10 rounded-full bg-pink-100 text-[#D0002E] font-bold flex items-center justify-center mx-auto mb-3">2</div>
+                    <h4 class="font-bold text-sm text-gray-900 mb-1">Send a Message</h4>
+                    <p class="text-xs text-gray-500">DM us on Instagram or tap the WhatsApp button below.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="text-center">
+                    <div class="w-10 h-10 rounded-full bg-pink-100 text-[#D0002E] font-bold flex items-center justify-center mx-auto mb-3">3</div>
+                    <h4 class="font-bold text-sm text-gray-900 mb-1">Confirm Details</h4>
+                    <p class="text-xs text-gray-500">Confirm payment preference (Bank Transfer or Cash on Delivery).</p>
+                </div>
+                <!-- Step 4 -->
+                <div class="text-center">
+                    <div class="w-10 h-10 rounded-full bg-pink-100 text-[#D0002E] font-bold flex items-center justify-center mx-auto mb-3">4</div>
+                    <h4 class="font-bold text-sm text-gray-900 mb-1">Islandwide Delivery</h4>
+                    <p class="text-xs text-gray-500">Your pretty pack will be shipped safely straight to you!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Socials & Contact Section -->
+    <section id="contact" class="max-w-4xl mx-auto px-4 py-16 text-center">
+        <h2 class="serif-title text-3xl font-bold text-gray-900 mb-2">Connect With Us</h2>
+        <p class="text-gray-500 text-sm mb-8">Follow us for new arrivals, cute unboxing videos, and exclusive drops! 🍒💕</p>
+        
+        <div class="flex flex-wrap justify-center gap-4 mb-12">
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/cherry_glow_25?igsh=MXAyb21jcnA1MGl1Yw==" target="_blank" class="flex items-center space-x-2 bg-gradient-to-r from-purple-500 via-pink-500 to-orange-500 text-white px-5 py-2.5 rounded-full font-bold text-sm hover:opacity-90 transition">
+                <span>Instagram</span>
+            </a>
+            <!-- TikTok -->
+            <a href="https://www.tiktok.com/@cherry.glow839?_r=1&_t=ZS-96jVXHRQ5xs" target="_blank" class="flex items-center space-x-2 bg-black text-white px-5 py-2.5 rounded-full font-bold text-sm hover:opacity-90 transition">
+                <span>TikTok</span>
+            </a>
+            <!-- WhatsApp -->
+            <a href="https://wa.me/94726306626" target="_blank" class="flex items-center space-x-2 bg-green-500 text-white px-5 py-2.5 rounded-full font-bold text-sm hover:opacity-90 transition">
+                <span>WhatsApp</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-pink-100 py-8 text-center text-xs text-gray-400">
+        <p class="mb-2">🍒 <strong>Cherry Glow</strong> - Trendy Fancy Accessories, Sri Lanka 🇱🇰</p>
+        <p>&copy; 2026 Cherry Glow. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
